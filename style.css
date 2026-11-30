@@ -201,3 +201,7 @@ html.js .aflora.visible{opacity:1;transform:none}
   html.js .aflora{opacity:1;transform:none}
 }
 @media print{.techo,.estado,.sc-demobar{display:none}body{background:#fff;color:#000}}
+
+/* Saltar al contenido (accesibilidad) */
+.ir-al-grano{position:fixed;left:1rem;top:-5rem;z-index:100001;background:#fff;color:#111;padding:.7rem 1.1rem;font:600 .9rem system-ui,sans-serif;border:2px solid #111;transition:top .2s}
+.ir-al-grano:focus{top:1rem}
