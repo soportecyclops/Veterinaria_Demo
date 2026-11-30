@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="es-demo">
+<head>
+<script>(function(h){h.classList.add('js');var r=matchMedia('(prefers-reduced-motion: reduce)').matches;if(r){h.classList.add('reduced')}else{h.classList.add('pre');setTimeout(function(){h.classList.remove('pre')},9000)}})(document.documentElement)</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Centro Veterinario Pampa — ejemplo de página web para veterinarias | Soporte Cyclops</title>
+<meta name="description" content="Ejemplo real de página web para veterinarias, hecha por Soporte Cyclops. El Centro Veterinario Pampa es un negocio ficticio: la página muestra cómo quedaría la de tu veterinaria.">
+
+<link rel="canonical" href="https://www.soportecyclops.com.ar/demos/veterinaria/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="Centro Pampa">
+<meta property="og:title" content="Centro Veterinario Pampa | Medicina y cirugía especializada en Palermo">
+<meta property="og:description" content="Quirófano, laboratorio con resultados en 15 minutos y consultorio felino en Palermo.">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://www.soportecyclops.com.ar/demos/veterinaria/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Portada de la web de Centro Pampa">
+<link rel="preload" as="font" type="font/woff2" href="fonts/manrope-700.woff2" crossorigin>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0a1424">
+<link rel="stylesheet" href="demobar.css">
+<link rel="stylesheet" href="transicion.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VeterinaryCare", "name": "Centro Veterinario Pampa", "image": "https://www.soportecyclops.com.ar/demos/veterinaria/og.jpg", "url": "https://www.soportecyclops.com.ar/demos/veterinaria/", "telephone": "+5491112345678", "address": {"@type": "PostalAddress", "streetAddress": "Av. Santa Fe 3200", "addressLocality": "Palermo", "addressRegion": "CABA", "addressCountry": "AR"}, "openingHours": ["Mo-Sa 09:00-20:00"]}</script>
+  <script type="module" crossorigin src="./assets/index-BhWS1zx9.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CM_1dsUP.css">
+</head>
+<body>
+<a href="#contenido" class="ir-al-grano">Saltar al contenido principal</a>
+<div class="progreso" aria-hidden="true"><i></i></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="grano" aria-hidden="true"></div>
+<canvas id="estela" aria-hidden="true"></canvas>
+<div id="anillo" class="anillo" aria-hidden="true"></div>
+
+<header class="barra" id="barra">
+  <a href="#inicio" class="sello" aria-label="Inicio — Centro Pampa">
+    <b>Centro Pampa</b>
+    <i>Veterinaria especializada</i>
+  </a>
+  
+  <button class="hamburguesa" id="hamburguesa" aria-label="Abrir menú" aria-expanded="false" aria-controls="rutas">
+    <span class="hamburguesa__rayas" aria-hidden="true"><i></i><i></i></span>
+  </button>
+  <nav class="rutas" id="rutas" aria-label="Secciones"><a href="#metodo">Cómo trabajamos</a><a href="#armar">Armá la visita</a><a href="#equipo">Veterinarios</a><a href="#precios">Especialidades</a><a href="#instalaciones">Instalaciones</a><a href="#turnero" class="turno">Sacar turno</a></nav>
+</header>
+
+<main id="contenido">
+
+  <section class="hero" id="inicio" aria-labelledby="h1">
+    <div class="hero__texto">
+      <p class="chapa">Palermo · Cirujanos y anestesistas matriculados</p>
+      <h1 id="h1"><span class="l" style="--i:0"><span>Medicina de</span></span><span class="l l--roja" style="--i:1"><span>alta complejidad.</span></span><span class="l" style="--i:2"><span>Trato</span></span><span class="l l--roja" style="--i:3"><span>humano.</span></span></h1>
+      <p class="hero__lede">Quirófano equipado, laboratorio in situ e imágenes en el mismo edificio. <b>Consulta, estudios y plan terapéutico en una sola visita.</b></p>
+      <div class="hero__acciones">
+        <a href="#turnero" class="golpe">Sacar turno</a>
+        <a href="https://wa.me/5491112345678?text=Hola%2C%20quiero%20sacar%20un%20turno%20para%20mi%20mascota" class="enlace">o escribinos por WhatsApp</a>
+      </div>
+      <p class="estado" id="estado"><i aria-hidden="true"></i><span>Lunes a sábado 9 a 20</span></p>
+      <p class="libre" id="libre" hidden></p>
+    </div>
+    <a href="#metodo" class="hero__baja" aria-label="Bajar"><span>Scroll</span><i aria-hidden="true"></i></a>
+  </section>
+
+  <div class="marquesina" aria-hidden="true">
+    <div class="marquesina__fila"><div class="marquesina__tira"><span>Laboratorio in situ</span><i></i><span>Anestesista exclusivo</span><i></i><span>Consultorio felino aislado</span><i></i><span>Protocolo fear-free</span><i></i><span>Imágenes médicas</span><i></i><span>Derivación a guardia 24 h</span><i></i><span>Laboratorio in situ</span><i></i><span>Anestesista exclusivo</span><i></i><span>Consultorio felino aislado</span><i></i><span>Protocolo fear-free</span><i></i><span>Imágenes médicas</span><i></i><span>Derivación a guardia 24 h</span><i></i><span>Laboratorio in situ</span><i></i><span>Anestesista exclusivo</span><i></i><span>Consultorio felino aislado</span><i></i><span>Protocolo fear-free</span><i></i><span>Imágenes médicas</span><i></i><span>Derivación a guardia 24 h</span><i></i><span>Laboratorio in situ</span><i></i><span>Anestesista exclusivo</span><i></i><span>Consultorio felino aislado</span><i></i><span>Protocolo fear-free</span><i></i><span>Imágenes médicas</span><i></i><span>Derivación a guardia 24 h</span><i></i></div></div>
+    <div class="marquesina__fila marquesina__fila--hueca"><div class="marquesina__tira"><span>Laboratorio in situ</span><i></i><span>Anestesista exclusivo</span><i></i><span>Consultorio felino aislado</span><i></i><span>Protocolo fear-free</span><i></i><span>Imágenes médicas</span><i></i><span>Derivación a guardia 24 h</span><i></i><span>Laboratorio in situ</span><i></i><span>Anestesista exclusivo</span><i></i><span>Consultorio felino aislado</span><i></i><span>Protocolo fear-free</span><i></i><span>Imágenes médicas</span><i></i><span>Derivación a guardia 24 h</span><i></i><span>Laboratorio in situ</span><i></i><span>Anestesista exclusivo</span><i></i><span>Consultorio felino aislado</span><i></i><span>Protocolo fear-free</span><i></i><span>Imágenes médicas</span><i></i><span>Derivación a guardia 24 h</span><i></i><span>Laboratorio in situ</span><i></i><span>Anestesista exclusivo</span><i></i><span>Consultorio felino aislado</span><i></i><span>Protocolo fear-free</span><i></i><span>Imágenes médicas</span><i></i><span>Derivación a guardia 24 h</span><i></i></div></div>
+  </div>
+
+  <section class="tiempos" id="metodo" aria-labelledby="h-hist">
+    <div class="tiempos__pin">
+      <div class="tiempos__col">
+        <p class="rotulo">Del ingreso al alta</p>
+        <h2 id="h-hist">Cómo<br>trabajamos</h2>
+        <div class="tiempos__lista">
+          <article class="tiempo activo">
+            <b class="tiempo__n">01</b>
+            <h3>Laboratorio en 15 minutos</h3>
+            <p>Hemograma y bioquímica con equipos propios. Los valores críticos no esperan a un laboratorio externo.</p>
+          </article>
+          <article class="tiempo">
+            <b class="tiempo__n">02</b>
+            <h3>Monitoreo continuo</h3>
+            <p>Frecuencia cardíaca, oxígeno y presión en vivo, en la consulta y en la internación.</p>
+          </article>
+          <article class="tiempo">
+            <b class="tiempo__n">03</b>
+            <h3>Quirófano con anestesista exclusivo</h3>
+            <p>Riesgo quirúrgico previo obligatorio y un anestesista distinto del cirujano durante toda la cirugía.</p>
+          </article>
+          <article class="tiempo">
+            <b class="tiempo__n">04</b>
+            <h3>Alta con historia clínica</h3>
+            <p>Plan por escrito y seguimiento. Si se descompensa de noche, la historia viaja con vos a la guardia.</p>
+          </article>
+        </div>
+        <p class="tiempos__cuenta" aria-hidden="true"><span id="tiempo-actual">01</span> / 04</p>
+        <a href="#armar" class="saltar">Saltar el recorrido</a>
+      </div>
+      <div class="tiempos__escena" aria-hidden="true">
+        <div class="objeto-css"></div>
+        <div class="hud">
+          <p class="hud__linea"><span id="hud-fase">Laboratorio</span><span id="hud-min">15 min</span></p>
+          <div class="hud__barra"><i class=on style="--w:25"></i><i style="--w:25"></i><i style="--w:25"></i><i style="--w:25"></i></div>
+          <p class="hud__pie"><span>Una sola</span><span>visita</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="oficio" id="oficio" aria-labelledby="h-oficio">
+    <div class="oficio__cab">
+      <p class="rotulo entra">Infraestructura</p>
+      <h2 id="h-oficio">Todo adentro,<br>nada tercerizado</h2>
+      <p class="tramo__entrada entra">Quirófano, laboratorio e imágenes bajo el mismo techo. No hay que mover al paciente de edificio ni esperar un correo con resultados.</p>
+    </div>
+    <div class="oficio__grilla">
+      <figure class="oficio__foto oficio__foto--a">
+        <img src="img/03-quirofano-de-alta-complejidad.jpg" width="1171" height="781" alt="Quirófano veterinario de alta complejidad" loading="lazy" decoding="async">
+        <figcaption>Quirófano con anestesia inhalatoria y monitoreo multiparamétrico.</figcaption>
+      </figure>
+      <figure class="oficio__foto oficio__foto--b">
+        <img src="img/05-area-de-laboratorio-clinico.jpg" width="1170" height="780" alt="Área de laboratorio clínico veterinario" loading="lazy" decoding="async">
+        <figcaption>Laboratorio clínico propio</figcaption>
+      </figure></div>
+    <ul class="oficio__cifras"><li class="oficio__cifra"><b>15 min</b><span>hemograma y bioquímica</span></li><li class="oficio__cifra"><b>1 visita</b><span>consulta, estudios y plan</span></li><li class="oficio__cifra"><b>24 h</b><span>derivación a red de guardia</span></li></ul>
+  </section>
+
+  <section class="tramo armar" id="armar" aria-labelledby="h-armar">
+    <p class="rotulo entra">Antes de venir</p>
+    <h2 id="h-armar">Armá la visita</h2>
+    <p class="tramo__entrada entra">Contanos quién es, qué necesita y cómo lleva el consultorio. Te mostramos cuánto dura, dónde lo atendemos y con quién conviene sacar el turno.</p>
+    <div class="corte entra"><div class="corte__escena armar__escena"></div><div class="corte__panel">
+  <fieldset class="corte__grupo"><legend>¿Quién viene?</legend><div class="chips"><label class="chip"><input type="radio" name="esp" value="perro" checked><span>Perro</span></label><label class="chip"><input type="radio" name="esp" value="gato"><span>Gato</span></label><label class="chip"><input type="radio" name="esp" value="otro"><span>Otro</span></label></div></fieldset>
+  <fieldset class="corte__grupo"><legend>¿Qué necesita?</legend><div class="chips"><label class="chip"><input type="radio" name="mot" value="control" checked><span>Control y vacunas</span></label><label class="chip"><input type="radio" name="mot" value="pasa"><span>Le pasa algo</span></label><label class="chip"><input type="radio" name="mot" value="lab"><span>Análisis de sangre</span></label><label class="chip"><input type="radio" name="mot" value="cirugia"><span>Cirugía programada</span></label></div></fieldset>
+  <fieldset class="corte__grupo"><legend>En la sala de espera…</legend><div class="chips"><label class="chip"><input type="radio" name="car" value="tranquilo" checked><span>Está tranquilo</span></label><label class="chip"><input type="radio" name="car" value="estres"><span>Se estresa</span></label></div></fieldset>
+  <ul class="corte__lectura" id="armar-lectura" aria-live="polite"></ul>
+  <button type="button" class="golpe" id="armar-reservar">Sacar turno con esto <span aria-hidden="true">→</span></button>
+ </div></div>
+  </section>
+
+  <section class="tramo equipo" id="equipo" aria-labelledby="h-equipo">
+    <p class="rotulo entra">Veterinarios</p>
+    <h2 id="h-equipo">Elegí quién lo atiende</h2>
+    <p class="tramo__entrada entra">Cada profesional lleva su área. Si ya sabés cuál, reservás directo; si no, te sugerimos uno según lo que armaste arriba.</p>
+    <ul class="equipo__lista">
+      <li class="barbero entra"><span class="avatar avatar--grande" style="--tono:#FFB454" aria-hidden="true">DM</span><h3>Dra. Marina Quiroga</h3><p class="barbero__rol">Clínica médica y felinos</p><p>Consultorio cat-friendly con protocolo fear-free para bajar el estrés.</p><a href="#turnero" class="golpe golpe--fantasma" data-barbero="marina">Reservar con Dra. Quiroga</a></li>
+      <li class="barbero entra"><span class="avatar avatar--grande" style="--tono:#5FD9B0" aria-hidden="true">DF</span><h3>Dr. Federico Salas</h3><p class="barbero__rol">Cirugía y traumatología</p><p>Tejidos blandos y traumatología, con anestesista exclusivo.</p><a href="#turnero" class="golpe golpe--fantasma" data-barbero="federico">Reservar con Dr. Salas</a></li>
+      <li class="barbero entra"><span class="avatar avatar--grande" style="--tono:#8FB4FF" aria-hidden="true">DJ</span><h3>Dra. Julieta Ferrari</h3><p class="barbero__rol">Laboratorio e imágenes</p><p>Hemograma, bioquímica y diagnóstico por imágenes.</p><a href="#turnero" class="golpe golpe--fantasma" data-barbero="julieta">Reservar con Dra. Ferrari</a></li>
+    </ul>
+  </section>
+
+  <section class="tramo" id="precios" aria-labelledby="h-precios">
+    <p class="rotulo entra">Especialidades</p>
+    <h2 id="h-precios">Qué resolvemos<br>acá adentro</h2>
+    <p class="tramo__entrada entra">Capacidad instalada para ir de un chequeo de rutina a una intervención traumatológica compleja, sin mover al paciente.</p>
+    <ul class="pizarra">
+      <li class="renglon entra" style="--d:0">
+        <div class="renglon__linea">
+          <h3>Cirugía y anestesiología</h3>
+          <span class="renglon__puntos" aria-hidden="true"></span>
+          <span class="renglon__precio"><b>Riesgo previo</b><small>anestesista exclusivo</small></span>
+        </div>
+        <p>Tejidos blandos y traumatología, con anestesia inhalatoria, monitoreo multiparamétrico y respirador artificial.</p>
+        <a class="renglon__reservar" href="#turnero" data-servicio="consulta">Reservar este <span aria-hidden="true">→</span></a>
+      </li>
+      <li class="renglon entra" style="--d:1">
+        <div class="renglon__linea">
+          <h3>Laboratorio in situ</h3>
+          <span class="renglon__puntos" aria-hidden="true"></span>
+          <span class="renglon__precio"><b>15 min</b><small>sin derivar la muestra</small></span>
+        </div>
+        <p>Hemograma y bioquímica sanguínea con equipos propios. Los valores críticos no esperan.</p>
+        <a class="renglon__reservar" href="#turnero" data-servicio="lab">Reservar este <span aria-hidden="true">→</span></a>
+      </li>
+      <li class="renglon entra" style="--d:2">
+        <div class="renglon__linea">
+          <h3>Control y vacunación</h3>
+          <span class="renglon__puntos" aria-hidden="true"></span>
+          <span class="renglon__precio"><b>20 min</b><small>plan anual</small></span>
+        </div>
+        <p>Examen clínico, vacunas al día y desparasitación, con recordatorio por WhatsApp.</p>
+        <a class="renglon__reservar" href="#turnero" data-servicio="vacunas">Reservar este <span aria-hidden="true">→</span></a>
+      </li>
+      <li class="renglon entra" style="--d:3">
+        <div class="renglon__linea">
+          <h3>Espacio cat-friendly</h3>
+          <span class="renglon__puntos" aria-hidden="true"></span>
+          <span class="renglon__precio"><b>Sala separada</b><small>protocolo fear-free</small></span>
+        </div>
+        <p>Consultorio felino aislado acústicamente para bajar el estrés hospitalario.</p>
+        <a class="renglon__reservar" href="#turnero" data-servicio="consulta">Reservar este <span aria-hidden="true">→</span></a>
+      </li>
+    </ul>
+  </section>
+
+  <section class="tramo" id="instalaciones" aria-labelledby="h-inst">
+    <p class="rotulo entra">Horarios y urgencias</p>
+    <h2 id="h-inst">Cuándo estamos y qué hacer si no</h2>
+    <p class="tramo__entrada entra">Preferimos que sepas adónde ir a cualquier hora, antes que descubrirlo con el animal en brazos.</p>
+    <ul class="cartera">
+      <li class="ficha entra"><h3>Horario de atención</h3><p>Lunes a sábado, de 9 a 20. Domingos y feriados, cerrado.</p></li>
+      <li class="ficha entra"><h3>Fuera de horario</h3><p>Llamá al 11 1234-5678 y te derivamos de inmediato a la red de alta complejidad. Enviamos su historia clínica antes de que llegues.</p></li>
+      <li class="ficha entra"><h3>Cómo llegar</h3><p>Av. Santa Fe 3200, Palermo. Subte D (Bulnes o Agüero) y colectivos 12, 15, 29, 39, 64, 68 y 152. Dársena de urgencias en la puerta.</p></li>
+    </ul>
+  </section>
+  <section class="tramo turnero" id="turnero" aria-labelledby="h-turnero">
+    <p class="rotulo entra">Reservá</p>
+    <h2 id="h-turnero">Su turno, en cinco pasos</h2>
+    <div class="turnero__app" id="turnero-app">
+      <div class="turnero__respaldo">
+        <p class="tramo__entrada">Sacá el turno por WhatsApp. Te respondemos en el día hábil.</p>
+        <a href="https://wa.me/5491112345678?text=Hola%2C%20quiero%20sacar%20un%20turno%20para%20mi%20mascota" class="golpe">Escribinos por WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="tramo" id="dudas" aria-labelledby="h-dudas">
+    <p class="rotulo entra">Antes de venir</p>
+    <h2 id="h-dudas">Dudas frecuentes</h2>
+    <details class="pregunta entra">
+      <summary>¿Trabajan con prepagas veterinarias?</summary>
+      <p>Somos prestadores directos de Osde Mascotas, Puppis Care y VetPlan. Para clientes particulares aceptamos efectivo, transferencia y tarjetas de crédito con cuotas fijas en cirugías programadas.</p>
+    </details>
+    <details class="pregunta entra">
+      <summary>¿Cómo es el protocolo para cirugías?</summary>
+      <p>Toda intervención lleva un riesgo quirúrgico previo: análisis de sangre y electrocardiograma. El día de la cirugía queda monitoreado por un anestesista exclusivo, separado del cirujano principal.</p>
+    </details>
+    <details class="pregunta entra">
+      <summary>¿Qué pasa si se descompensa de madrugada?</summary>
+      <p>Llamanos igual. El teléfono deriva a la red de guardia con la que trabajamos y te indicamos el centro más cercano. Enviamos la historia clínica para que no empiecen de cero.</p>
+    </details>
+  </section>
+
+</main>
+
+<footer class="cierre" id="donde">
+  <div class="cierre__caja">
+    <h2>Av. Santa Fe 3200, Palermo</h2>
+    <div class="cierre__datos">
+      <div><h3>Horarios</h3><p>Lunes a sábado, 9 a 20</p><p>Domingos y feriados, cerrado</p></div>
+      <div><h3>Contacto</h3><p><a href="https://wa.me/5491112345678">WhatsApp 11 1234-5678</a></p><p><a href="tel:+541144445555">(011) 4444-5555</a></p><p>Av. Santa Fe 3200, Palermo, CABA</p></div>
+      <div><h3>Legal</h3><p><a href="https://autogestion.produccion.gob.ar/consumidores" rel="noopener">Defensa del Consumidor</a></p><p><a href="https://www.argentina.gob.ar/aaip/datospersonales" rel="noopener">Protección de datos</a></p></div>
+    </div>
+    <div class="mapa" id="mapa">
+      <iframe title="Mapa: Av. Santa Fe 3200, Palermo, Buenos Aires, Argentina" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen
+        src="https://www.google.com/maps?q=Av.+Santa+Fe+3200,+Palermo,+Buenos+Aires,+Argentina&amp;z=16&amp;hl=es&amp;output=embed"></iframe>
+      <a class="golpe golpe--fantasma" href="https://www.google.com/maps/dir/?api=1&amp;destination=Av.+Santa+Fe+3200,+Palermo,+Buenos+Aires,+Argentina" target="_blank" rel="noopener">Cómo llegar <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="cierre__legal">
+      <p>© 2026 Centro Pampa. Todos los derechos reservados.</p>
+      <p>Demostración: el Centro Veterinario Pampa es un negocio ficticio. Fotografías de demostración: Unsplash (Unsplash License).</p>
+    </div>
+  </div>
+</footer>
+
+
+<div class="sc-demobar" role="complementary" aria-label="Aviso de demostración">
+  <p class="sc-demobar__txt">
+    <strong>Ejemplo de demostración.</strong>
+    <span>Centro Pampa es un negocio ficticio. Esta página la hicimos para mostrar cómo quedaría la tuya.</span>
+  </p>
+  <div class="sc-demobar__acts">
+    <a class="sc-demobar__cta" href="https://wa.me/5491166804450?text=Hola%2C%20vi%20el%20ejemplo%20de%20veterinaria%20y%20quiero%20una%20web%20para%20mi%20negocio" target="_blank" rel="noopener">Quiero una así</a>
+    <a class="sc-demobar__back" href="https://www.soportecyclops.com.ar/demos/">Ver los otros ejemplos</a>
+  </div>
+</div>
+</body>
+</html>

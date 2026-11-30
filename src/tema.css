@@ -1,0 +1,64 @@
+@font-face{font-family:'Manrope';font-style:normal;font-weight:400;font-display:swap;src:url('/fonts/manrope-400.woff2') format('woff2')}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:500;font-display:swap;src:url('/fonts/manrope-500.woff2') format('woff2')}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:700;font-display:swap;src:url('/fonts/manrope-700.woff2') format('woff2')}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:800;font-display:swap;src:url('/fonts/manrope-800.woff2') format('woff2')}
+
+/* Pampa: azul noche de quirófano, ámbar cálido, menta. */
+:root{
+  --noche:#0a1424;--noche-alto:#101f36;--noche-medio:#17294a;--noche-rgb:10 20 36;
+  --crudo:#f4f7f7;--crudo-hondo:#dbe5e5;--crudo-rgb:244 247 247;--suave:#c6d3d3;
+  --senal:#ffb454;--senal-viva:#ffc680;--senal-os:#8a4f00;--viva-rgb:255 180 84;
+  --ok:#8fe0b0;--ok-rgb:143 224 176;--acento2-rgb:95 217 176;--acento2-os:#0f6d52;
+  --gris:#93aaaa;--linea:rgb(244 247 247/.15);
+  --tit:'Manrope',system-ui,-apple-system,sans-serif;
+  --dato:'Manrope',system-ui,-apple-system,sans-serif;
+}
+body,p,li,td,th,summary,label,input,select,textarea,button{font-family:var(--dato)}
+h1,h2,h3,.sello b,.tiempo__n,.oficio__cifra b,.intro__marca{font-weight:700}
+h1{font-size:clamp(2.2rem,6.4vw,5.6rem)!important}
+h2{font-size:clamp(1.9rem,4.4vw,3.6rem)!important}
+h1{letter-spacing:-.025em;line-height:1}
+h2{letter-spacing:-.015em}
+.dato,.rotulo,.chapa,.estado,.libre,.golpe,.pasos li,.nota,.chip span,.hud,.tiempos__cuenta,.saltar{font-family:var(--dato);font-weight:600}
+.golpe,.chip input:checked+span,.rutas .turno,.ir-al-grano{color:#0a1424}
+.rutas .turno{background:var(--senal)}
+.chip input:checked+span{background:var(--senal);border-color:var(--senal)}
+.avatar{color:#0a1424;font-family:var(--tit);font-weight:600}
+.cierre{background:var(--crudo)}
+.cierre h2,.cierre h3,.cierre p,.cierre a{color:#0a1424}
+.cierre h3{color:var(--senal-os)}
+.cierre__legal p{color:#52585d}
+.cierre .mapa .golpe--fantasma{color:#0a1424;border-color:#0a1424}
+
+/* Cartera */
+.cartera{list-style:none;margin:2.5rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.2rem}
+.ficha{display:grid;gap:.7rem;align-content:start;padding:1.5rem;border:1px solid var(--linea);border-radius:6px;background:var(--noche-alto)}
+.ficha h3{font:500 1.35rem var(--tit);margin:0}
+.ficha p{margin:0;color:var(--suave);font-size:.95rem}
+.ficha__tag{font:600 .7rem var(--dato)!important;letter-spacing:.18em;text-transform:uppercase;color:var(--senal-viva)!important}
+.ficha__lugar{color:var(--crudo)!important;font-weight:500}
+.ficha__datos{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.4rem}
+.ficha__datos li{padding:.2rem .6rem;border:1px solid var(--linea);border-radius:99px;font-size:.78rem;color:var(--suave)}
+.ficha__precio{font:500 1.5rem var(--tit)!important;color:var(--crudo)!important;margin-top:.3rem!important}
+.corte__panel,.corte__grupo,.rango{min-width:0}
+.rango input{display:block;width:100%;max-width:100%;min-width:0;margin:.5rem 0 0;box-sizing:border-box}
+@media (max-width:30rem){.armar__escena{padding:1rem}}
+@media (max-width:56rem){.corte{grid-template-columns:minmax(0,1fr)}.chip span{padding:.55rem .75rem;letter-spacing:.03em}}
+.corte__panel{grid-template-columns:minmax(0,1fr)}
+.corte__lectura li,.corte__lectura span,.corte__lectura em,.resumen *{min-width:0;overflow-wrap:anywhere}
+.corte__lectura li{grid-template-columns:minmax(0,auto) minmax(0,1fr)}
+
+.armar__escena{max-width:34rem;padding:1.4rem;border:1px solid var(--linea);background:linear-gradient(180deg,var(--noche-medio),var(--noche));display:block}
+.son-svg{width:100%;height:auto;overflow:visible}
+.s-v{fill:var(--senal-viva);font:700 20px var(--tit)}
+.corte__panel,.corte__grupo{min-width:0}.corte__panel{grid-template-columns:minmax(0,1fr)}
+@media (max-width:56rem){.corte{grid-template-columns:minmax(0,1fr)}.chip span{padding:.55rem .75rem;letter-spacing:.03em}}
+.corte__lectura li,.corte__lectura span,.corte__lectura em,.resumen *{min-width:0;overflow-wrap:anywhere}
+.corte__lectura li{grid-template-columns:minmax(0,7rem) minmax(0,1fr)}.corte__lectura em{white-space:normal}
+.ficha h3{font:700 1.2rem var(--tit)}
+@media (max-width:40rem){.renglon__linea{flex-wrap:wrap;gap:.3rem 1rem}.renglon__puntos{display:none}.renglon__precio{white-space:normal;text-align:left;max-width:100%}.renglon__precio small{display:block;white-space:normal}}
+
+.golpe--fantasma,.golpe--fantasma:hover{color:var(--crudo)}
+
+h1{font-size:clamp(2rem,min(5.4vw,9.4vh),5.2rem)!important}
+.vet-svg{width:100%;height:auto;overflow:visible}
