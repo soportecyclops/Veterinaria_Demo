@@ -39,7 +39,7 @@ const irA = (destino, inmediato = false) => {
 };
 $$('a[href^="#"]').forEach((a) => a.addEventListener('click', (e) => {
   const h = a.getAttribute('href');
-  if (h.length > 1 && $(h)) { e.preventDefault(); irA(h); cerrarMenu(); }
+  if (h.length > 1 && $(h)) { e.preventDefault(); irA(h); cerrarMenu(); const t = $(h); if (t) { if (!t.hasAttribute('tabindex')) t.setAttribute('tabindex', '-1'); t.focus({ preventScroll: true }); } }
 }));
 
 /* ---------- Menú móvil ---------- */

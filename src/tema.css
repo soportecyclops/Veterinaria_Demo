@@ -60,5 +60,5 @@ h2{letter-spacing:-.015em}
 
 .golpe--fantasma,.golpe--fantasma:hover{color:var(--crudo)}
 
-h1{font-size:clamp(2rem,min(5.4vw,9.4vh),5.2rem)!important}
+h1{font-size:clamp(2rem,min(5.4vw,8vh),5.2rem)!important}
 .vet-svg{width:100%;height:auto;overflow:visible}

@@ -115,7 +115,8 @@ export class EscenaBase {
       const k = Math.min(1, Math.max(0, (S.camZ - 9) / 10));
       z = (S.camZ * 1.55 + 8) * (1 - k) + S.camZ * 2.05 * k; ox = S.offX * 0.35; oy = S.offY + 0.22 * k;
     }
-    this.camera.setViewOffset(this.w, this.h, ox * this.w, oy * this.h, this.w, this.h);
+    const rem = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16, Wc = Math.min(this.w, 90 * rem);
+    this.camera.setViewOffset(this.w, this.h, ox * Wc, oy * this.h, this.w, this.h);
     return z;
   }
   dibujar(dt) {
